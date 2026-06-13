@@ -1,0 +1,11 @@
+[MASTER]
+extension-pkg-whitelist=PySide6
+ignore=CVS
+ignored-modules=PySide6,peewee
+disable=C0111,  # missing-docstring
+        C0103,  # invalid-name
+        W0703,  # broad-except
+        R0902,  # too-many-instance-attributes
+        R0903,  # too-few-public-methods
+        E0611,  # no-name-in-module (PySide6)
+        E1101,  # no-member (PySide6)

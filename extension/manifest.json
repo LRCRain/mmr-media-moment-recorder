@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Review Machine Spy",
+  "version": "1.0",
+  "description": "Sends Bilibili playback status to Review Machine.",
+  "permissions": [],
+  "host_permissions": [
+    "http://localhost:19527/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://www.bilibili.com/video/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

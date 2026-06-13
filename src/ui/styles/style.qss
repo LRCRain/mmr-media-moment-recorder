@@ -1,0 +1,277 @@
+/* Global Reset */
+QWidget {
+    background-color: #18181B;
+    color: #F4F4F5;
+    font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-size: 14px;
+}
+
+/* Typography */
+QLabel {
+    color: #F4F4F5;
+}
+
+QLabel#Header {
+    font-size: 24px;
+    font-weight: bold;
+    color: #F4F4F5;
+    margin-bottom: 16px;
+}
+
+QLabel#SubHeader {
+    font-size: 18px;
+    font-weight: 600;
+    color: #E4E4E7;
+}
+
+QLabel#Muted {
+    color: #A1A1AA;
+    font-size: 12px;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #27272A;
+    border: 1px solid #52525B;
+    border-radius: 6px;
+    padding: 6px 16px;
+    color: #F4F4F5;
+}
+
+QPushButton:hover {
+    background-color: #3F3F46;
+    border-color: #71717A;
+}
+
+QPushButton:pressed {
+    background-color: #18181B;
+}
+
+QPushButton:disabled {
+    background-color: #18181B;
+    border-color: #27272A;
+    color: #52525B;
+}
+
+/* Primary Button (Blue/Indigo) */
+QPushButton[class="primary"] {
+    background-color: #6366F1;
+    border: 1px solid #4F46E5;
+}
+
+QPushButton[class="primary"]:hover {
+    background-color: #818CF8;
+}
+
+QPushButton[class="primary"]:pressed {
+    background-color: #4F46E5;
+}
+
+/* Danger Button (Red) */
+QPushButton[class="danger"] {
+    background-color: #7F1D1D; /* Darker red bg */
+    border: 1px solid #EF4444;
+    color: #FCA5A5;
+}
+
+QPushButton[class="danger"]:hover {
+    background-color: #991B1B;
+    color: #FFF;
+}
+
+/* Success Button (Green) */
+QPushButton[class="success"] {
+    background-color: #14532D;
+    border: 1px solid #22C55E;
+    color: #86EFAC;
+}
+
+QPushButton[class="success"]:hover {
+    background-color: #166534;
+    color: #FFF;
+}
+
+
+/* Inputs */
+QLineEdit, QTextEdit, QPlainTextEdit {
+    background-color: #27272A;
+    border: 1px solid #52525B;
+    border-radius: 6px;
+    padding: 8px;
+    color: #F4F4F5;
+    selection-background-color: #6366F1;
+    selection-color: #FFF;
+}
+
+QLineEdit:focus, QTextEdit:focus {
+    border: 1px solid #818CF8;
+}
+
+/* ComboBox */
+QComboBox {
+    background-color: #27272A;
+    border: 1px solid #52525B;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 20px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #27272A;
+    border: 1px solid #52525B;
+    selection-background-color: #3F3F46;
+}
+
+/* Tab Widget */
+QTabWidget::pane {
+    border: 1px solid #3F3F46;
+    background-color: #18181B;
+    border-radius: 0px 0px 6px 6px;
+}
+
+QTabBar::tab {
+    background-color: #27272A;
+    color: #A1A1AA;
+    padding: 10px 20px;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    margin-right: 2px;
+    margin-top: 6px; /* Added top spacing */
+}
+
+QTabBar::tab:selected {
+    background-color: #18181B; /* Match body bg */
+    color: #6366F1; /* Primary color */
+    border-bottom: 2px solid #6366F1;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #3F3F46;
+    color: #F4F4F5;
+}
+
+/* ScrollBar */
+QScrollBar:vertical {
+    border: none;
+    background: #18181B;
+    width: 10px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #3F3F46;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #52525B;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    border: none;
+    background: #18181B;
+    height: 10px;
+    margin: 0px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #3F3F46;
+    min-width: 20px;
+    border-radius: 5px;
+}
+
+/* GroupBox */
+QGroupBox {
+    border: 1px solid #3F3F46;
+    border-radius: 6px;
+    margin-top: 24px;
+    font-weight: bold;
+    color: #A1A1AA;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 5px;
+    left: 10px;
+}
+
+/* CheckBox */
+QCheckBox {
+    spacing: 8px;
+    color: #F4F4F5;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #52525B;
+    border-radius: 4px;
+    background: #27272A;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #6366F1;
+    border-color: #6366F1;
+    image: url(src/ui/assets/check.png); /* We don't have this, but standard indicator usually works fine with color */
+}
+
+/* ScrollArea */
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+/* Specific Component Styles */
+
+/* ProjectCard */
+QFrame#ProjectCard {
+    background-color: #27272A;
+    border: 1px solid #3F3F46;
+    border-radius: 12px;
+}
+
+QFrame#ProjectCard:hover {
+    border: 1px solid #71717A;
+    background-color: #27272A; /* Keep bg same, border changes */
+}
+
+/* ProjectCard[selected="true"] is handled in python via dynamic property selector if possible, 
+   but Qt CSS selectors for dynamic properties are tricky. 
+   We often use a separate class or ID. 
+   In code we will setProperty("selected", True) and unpolish/polish.
+*/
+QFrame#ProjectCard[selected="true"] {
+    border: 2px solid #6366F1;
+    background-color: #27272A;
+}
+
+/* Timeline */
+QWidget#TimelineWidget {
+    background-color: #18181B;
+    border-top: 1px solid #3F3F46;
+}
+
+/* Monitoring Stats */
+QLabel#StatHighlight { color: #FCD34D; font-size: 20px; font-weight: bold; }
+QLabel#StatLowlight { color: #38BDF8; font-size: 20px; font-weight: bold; }
+QLabel#StatBored { color: #A78BFA; font-size: 20px; font-weight: bold; }
+QLabel#StatTimer { color: #F4F4F5; font-size: 32px; font-weight: bold; font-family: "Consolas", monospace; }
+
+/* Status Bar / Log */
+QTextEdit#LogArea {
+    background-color: #121212;
+    border: 1px solid #27272A;
+    font-family: "Consolas", monospace;
+    font-size: 12px;
+    color: #A1A1AA;
+}
